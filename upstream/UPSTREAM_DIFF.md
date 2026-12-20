@@ -1,0 +1,146 @@
+# Upstream SDK changes
+
+## purchases-ios: 5.102.1 -> 5.114.0
+
+- Release notes: https://github.com/RevenueCat/purchases-ios/releases/tag/5.114.0
+- Full diff: https://github.com/RevenueCat/purchases-ios/compare/5.102.1...5.114.0
+- Protocol-relevant files changed:
+```
+Sources/Ads/AdTracker.swift
+Sources/Ads/Events/AdEvent.swift
+Sources/Ads/Events/AdEventStore.swift
+Sources/Ads/RewardVerification/Networking/GetRewardVerificationStatusOperation.swift
+Sources/Ads/RewardVerification/Networking/RewardVerificationStatusResponse.swift
+Sources/Ads/RewardVerification/Outcome.swift
+Sources/Ads/RewardVerification/Poller.swift
+Sources/Ads/RewardVerification/RewardVerificationPollStatus.swift
+Sources/Caching/Checksum.swift
+Sources/Caching/DeviceCache.swift
+Sources/Caching/FileRepository.swift
+Sources/Checkpoints/CheckpointDeliveryHistory.swift
+Sources/Checkpoints/CheckpointEvent.swift
+Sources/Checkpoints/CheckpointRuleDeliveryStore.swift
+Sources/Checkpoints/CheckpointWorkflowResolver.swift
+Sources/Checkpoints/Checkpoints.swift
+Sources/Checkpoints/DefaultCheckpointWorkflowResolver+Ad.swift
+Sources/Checkpoints/DefaultCheckpointWorkflowResolver+Offering.swift
+Sources/Checkpoints/ResolvedAdStep.swift
+Sources/Checkpoints/ResolvedCheckpointWorkflow.swift
+Sources/CodableExtensions/Store+Extensions.swift
+Sources/CustomerCenter/CustomerCenterConfigData.swift
+Sources/CustomerCenter/CustomerCenterPreviewData.swift
+Sources/Diagnostics/DiagnosticsEvent.swift
+Sources/Diagnostics/DiagnosticsFileHandler.swift
+Sources/Diagnostics/DiagnosticsTracker.swift
+Sources/Diagnostics/FileHandler.swift
+Sources/Diagnostics/Networking/DiagnosticsSynchronizer.swift
+Sources/Error Handling/ErrorUtils.swift
+Sources/Error Handling/StoreKitError+Extensions.swift
+Sources/Events/EventBatch.swift
+Sources/Events/EventsManager.swift
+Sources/Events/FeatureEvents/FeatureEventStore.swift
+Sources/Events/FeatureEvents/Networking/FeatureEventsRequest+WorkflowEvent.swift
+Sources/FoundationExtensions/Data+Extensions.swift
+Sources/FoundationExtensions/String+Extensions.swift
+Sources/FoundationExtensions/UIApplication+RCExtensions.swift
+Sources/FoundationExtensions/URL+Extensions.swift
+Sources/FoundationExtensions/UserDefaults+Extensions.swift
+Sources/Generated/ErrorCode.swift
+```
+
+## purchases-android: 11.1.0 -> 11.10.1
+
+- Release notes: https://github.com/RevenueCat/purchases-android/releases/tag/11.10.1
+- Full diff: https://github.com/RevenueCat/purchases-android/compare/11.1.0...11.10.1
+- Protocol-relevant files changed:
+```
+purchases/src/main/kotlin/com/revenuecat/purchases/CustomerInfo.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/CustomerInfoUpdateHandler.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/DeviceIdentifierCollectionMode.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/EntitlementInfo.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/EntitlementInfos.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/Offerings.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/PackagePurchaseReference.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/PostReceiptHelper.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/PresentedOfferingContext.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/PromotionalEntitlementExpirationScheduler.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/PurchasesConfiguration.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/PurchasesFactory.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/PurchasesOrchestrator.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/RewardVerificationPollStatus.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/SubscriptionInfo.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/ads/ConfiguredAdRewards.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/ads/ConfiguredAdRewardsProvider.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/ads/events/AdTracker.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/amazon/AmazonBilling.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/blockstore/BlockstoreHelper.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/checkpoints/CheckpointEvent.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/checkpoints/CheckpointResolution.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/checkpoints/CheckpointWorkflowResolver.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/checkpoints/CheckpointWorkflowResolverImpl.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/AppConfig.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/Backend.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/BackendHelper.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/BillingAbstract.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/Config.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/CustomerInfoFactory.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/Dispatcher.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/EntitlementInfoFactories.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/HTTPClient.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/OfferingParser.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/caching/DeviceCache.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/caching/PayloadFileStore.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/checkpoints/CheckpointDeliveries.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/checkpoints/CheckpointResponse.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/checkpoints/CheckpointRuleSchedule.kt
+purchases/src/main/kotlin/com/revenuecat/purchases/common/diagnostics/DiagnosticsEntryName.kt
+```
+
+## purchases-js: 1.74.0 -> 1.84.1
+
+- Release notes: https://github.com/RevenueCat/purchases-js/releases/tag/1.84.1
+- Full diff: https://github.com/RevenueCat/purchases-js/compare/1.74.0...1.84.1
+- Protocol-relevant files changed:
+```
+src/behavioural-events/event.ts
+src/behavioural-events/events-tracker.ts
+src/behavioural-events/flush-manager.ts
+src/behavioural-events/paywall-event.ts
+src/behavioural-events/sdk-event-context.ts
+src/behavioural-events/sdk-event-helpers.ts
+src/behavioural-events/sdk-events.ts
+src/entities/customer-info.ts
+src/entities/errors.ts
+src/entities/external-purchase.ts
+src/entities/flags-config.ts
+src/entities/flow-event.ts
+src/entities/offerings.ts
+src/entities/paywall-listener.ts
+src/entities/present-paywall-params.ts
+src/entities/purchase-params.ts
+src/entities/purchases-config.ts
+src/entities/virtual-currencies.ts
+src/entities/virtual-currency.ts
+src/external/external-purchases-service.ts
+src/generated/error-codes.ts
+src/helpers/browser-globals.ts
+src/helpers/checkout-consent-helper.ts
+src/helpers/constants.ts
+src/helpers/decorators.ts
+src/helpers/discount-breakdown-helper.ts
+src/helpers/in-memory-cache.ts
+src/helpers/offerings-parser.ts
+src/helpers/paywall-discount-helpers.ts
+src/helpers/paywall-offer-helpers.ts
+src/helpers/paywall-package-info-helpers.ts
+src/helpers/paywall-period-helpers.ts
+src/helpers/paywall-price-helpers.ts
+src/helpers/paywall-variables-helpers.ts
+src/helpers/price-labels.ts
+src/helpers/purchase-operation-helper.ts
+src/helpers/simulated-store-post-receipt-helper.ts
+src/helpers/simulated-store-purchase-helper.ts
+src/helpers/uuid-helper.ts
+src/main.ts
+```
+
